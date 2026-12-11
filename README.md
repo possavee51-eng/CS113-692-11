@@ -23,3 +23,9 @@ data type -int -longเกฏบไบต์มากกขึ้น long long g
 return type
 - function
 sizeof() 
+## WEEK 2
+git clone <url> ชื่อโฟลเดอร์ที่อยากให้มันเป็น
+git pull origin main ถ้ามีในเครื่องแล้ว (กลับบ้านใช้คำสั้งนี้) 
+`ประกาศ charinput อย่างน้อย +2 ช่องเสมอ 
+แปลง  char ให้เป็น int ต้อง #include <stdlib.h>
+0, 0.0 , \0 ค่าเป็น false
