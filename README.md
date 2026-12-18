@@ -29,3 +29,6 @@ git pull origin main ถ้ามีในเครื่องแล้ว (ก
 `ประกาศ charinput อย่างน้อย +2 ช่องเสมอ 
 แปลง  char ให้เป็น int ต้อง #include <stdlib.h>
 0, 0.0 , \0 ค่าเป็น false
+## WEEK 3
+function
+math | pow(a,b) C ctype function
